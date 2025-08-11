@@ -62,6 +62,10 @@ body {
 .header__nav {
     /* Margen superior para separar el menú del logo */
     margin-top: 10px;
+
+    /* Modificaciones con FLEX*/
+    display: flex;
+    gap: 25px;
 }
 
 .header__nav-link {
@@ -70,12 +74,6 @@ body {
 
     /* Quita subrayado de los enlaces */
     text-decoration: none;
-
-    /* Margen horizontal entre enlaces */
-    margin: 0 10px;
-
-    /* Hace que los enlaces se comporten como elementos en línea */
-    display: inline-block;
 }
 
 .banner {
