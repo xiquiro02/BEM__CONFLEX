@@ -40,6 +40,10 @@ body {
 
     /* Alineación centrada del contenido */
     text-align: center;
+
+    /* Modificaciones con FLEX*/
+    display: flex;
+    justify-content: space-between;
 }
 
 .header__logo {
